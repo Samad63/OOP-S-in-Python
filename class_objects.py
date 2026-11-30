@@ -1,24 +1,21 @@
 class Student:
-    name = ""
-    age = 0
-    gender = ""
-
+   
     # Method
-    def set_info(self):
-        self.name = input("Enter your name: ")
-        self.age = int(input("Enter your age: "))
-        self.gender = input("Enter Your gender: ")
-    def display(self):
+    def __init__(self, name: str, age: int, gender: str) -> None:
+        # Attributes
+        self.name = name
+        self.age = age
+        self.gender = gender
+    
+   
+    def display(self) -> None:
         print(f"My name is {self.name}, age is {self.age} and gender is {self.gender}")
 
+    def get_age(self) -> int:
+        return self.age
 
 
-s1 = Student()
-s1.set_info()
+s1 = Student("Samad", 22, "Male")
 s1.display()
-
-s2 = Student()
-s2.set_info()
-s2.display()
-
+print(s1.get_age())
 
